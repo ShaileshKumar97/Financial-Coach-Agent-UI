@@ -12,6 +12,7 @@ import { ChatTranscript } from '@/components/app/chat-transcript';
 import { TileLayout } from '@/components/app/tile-layout';
 import { cn } from '@/lib/shadcn/utils';
 import { Shimmer } from '../ai-elements/shimmer';
+import { FinancialCard } from '@/components/app/financial-card';
 
 const MotionBottom = motion.create('div');
 
@@ -122,6 +123,8 @@ export const SessionView = ({
       />
       {/* Tile layout */}
       <TileLayout chatOpen={chatOpen} appConfig={appConfig} />
+      {/* Financial popup cards */}
+      <FinancialCard />
       {/* Bottom */}
       <MotionBottom
         {...BOTTOM_VIEW_MOTION_PROPS}
